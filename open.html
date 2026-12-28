@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; img-src 'self'; font-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Open Kartos</title>
+<link rel="icon" type="image/png" href="img/logo.png">
+<style>@font-face{font-family:'Inter Tight';font-weight:800;font-display:swap;src:url(fonts/inter-tight.woff2) format('woff2')}
+body{margin:0;background:#060708;color:#F4F5F2;font:17px/1.5 system-ui,sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center}
+main{width:100%;max-width:360px;padding:40px 24px;box-sizing:border-box;display:flex;flex-direction:column;gap:20px;align-items:flex-start}
+h1{margin:0;font:800 40px/1.02 'Inter Tight',sans-serif;letter-spacing:-.035em}p{margin:0;color:#C9CDD0}
+.go{width:100%;box-sizing:border-box;height:56px;border-radius:28px;background:#B8F34A;color:#0B1400;font-weight:600;text-decoration:none;display:flex;align-items:center;justify-content:center}
+.home{color:#C9CDD0;min-height:44px;display:inline-flex;align-items:center}a:focus-visible{outline:3px solid #6AA8FF;outline-offset:3px}</style>
+</head>
+<body>
+<main>
+<img src="img/logo.png" width="64" height="64" alt="">
+<h1>Open Kartos</h1>
+<p>On the phone that has the app, tap the button if it does not open by itself.</p>
+<a class="go" id="go" href="kartos://">Open the app</a>
+<a class="home" href="./">I do not have the app</a>
+</main>
+<script src="open.js"></script>
+</body>
+</html>
